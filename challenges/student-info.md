@@ -1,6 +1,6 @@
 # Student Info
 
-- Name: 
-- Roll Number: 
-- Section: 
-- GitHub Username: 
+- Name: Charan
+- Roll Number: 122
+- Section: 2
+- GitHub Username: Charan
